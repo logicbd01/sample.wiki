@@ -1,10 +1,10 @@
-/* Git&GitHubのメモ */
-- Gitインストール
+# /* Git&GitHubのメモ */
+## Gitインストール
 適当にインストール
-- 参考URL
+## 参考URL
 http://techacademy.jp/magazine/6235
 
-- git コマンド
+## git コマンド
 (ローカル)現在いるディレクトリ配下をgit管理にする
 > git init
 (ローカル)リモートリポジトリの設定
